@@ -1,0 +1,12 @@
+<!--pages/list/list.wxml-->
+<view class="container">
+  <view class="category-name">{{categoryName}}</view>
+  <view class="article-list">
+    <view class="article-card" wx:for="{{articles}}" wx:key="id" bindtap="goToDetail" data-id="{{item.id}}" data-link="{{item.link}}">
+      <view class="article-title">{{item.aiTitle}}</view>
+      <view class="article-summary">{{item.aiSummary}}</view>
+      <view class="article-time">{{item.pubTime}}</view>
+    </view>
+    <view wx:if="{{articles.length === 0}}" class="empty">暂无内容</view>
+  </view>
+</view>

@@ -1,0 +1,69 @@
+/* pages/admin/admin.wxss */
+.container {
+  background-color: #f8f8f8;
+  min-height: 100vh;
+}
+.tabs {
+  display: flex;
+  background: white;
+  border-bottom: 1rpx solid #eee;
+}
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 30rpx 0;
+  font-size: 32rpx;
+  color: #666;
+}
+.tab.active {
+  color: #07c160;
+  border-bottom: 4rpx solid #07c160;
+}
+.list {
+  padding: 30rpx;
+}
+.card {
+  background: white;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+}
+.title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 15rpx;
+}
+.summary {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 15rpx;
+}
+.time {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 20rpx;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+.approve {
+  background-color: #07c160;
+  color: white;
+  font-size: 28rpx;
+  padding: 10rpx 30rpx;
+  margin-right: 20rpx;
+  border-radius: 40rpx;
+}
+.reject {
+  background-color: #ff4d4f;
+  color: white;
+  font-size: 28rpx;
+  padding: 10rpx 30rpx;
+  border-radius: 40rpx;
+}
+.empty {
+  text-align: center;
+  padding: 100rpx 0;
+  color: #999;
+}

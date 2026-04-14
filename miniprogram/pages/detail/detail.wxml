@@ -1,0 +1,9 @@
+<!--pages/detail/detail.wxml-->
+<view class="container">
+  <view class="card">
+    <view class="title">{{article.aiTitle}}</view>
+    <view class="summary">{{article.aiSummary}}</view>
+    <view class="time">发布时间：{{article.pubTime}}</view>
+    <button class="weui-btn weui-btn_default" bindtap="copyLink">阅读原文</button>
+  </view>
+</view>

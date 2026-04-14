@@ -1,0 +1,40 @@
+/* pages/list/list.wxss */
+.container {
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  padding: 30rpx;
+}
+.category-name {
+  font-size: 40rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+  padding-left: 10rpx;
+}
+.article-card {
+  background: white;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.05);
+}
+.article-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15rpx;
+}
+.article-summary {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15rpx;
+}
+.article-time {
+  font-size: 24rpx;
+  color: #999;
+}
+.empty {
+  text-align: center;
+  padding: 100rpx 0;
+  color: #999;
+}

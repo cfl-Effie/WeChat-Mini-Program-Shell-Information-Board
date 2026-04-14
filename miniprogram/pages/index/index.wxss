@@ -1,0 +1,51 @@
+/* pages/index/index.wxss */
+.container {
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  padding-bottom: 40rpx;
+}
+.header {
+  background: linear-gradient(135deg, #07c160, #06ad56);
+  padding: 60rpx 30rpx;
+  text-align: center;
+  color: white;
+}
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+}
+.subtitle {
+  font-size: 28rpx;
+  opacity: 0.9;
+  margin-top: 10rpx;
+}
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 40rpx 30rpx;
+}
+.grid-item {
+  width: 30%;
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx 0;
+  margin-bottom: 30rpx;
+  text-align: center;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.05);
+}
+.icon {
+  width: 80rpx;
+  height: 80rpx;
+  margin-bottom: 20rpx;
+}
+.name {
+  font-size: 28rpx;
+  color: #333;
+}
+.footer {
+  padding: 30rpx;
+}
+.footer button {
+  margin-bottom: 20rpx;
+}

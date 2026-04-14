@@ -1,0 +1,9 @@
+<!--pages/submit/submit.wxml-->
+<view class="container">
+  <view class="card">
+    <view class="card-title">提交公众号文章链接</view>
+    <textarea class="link-input" placeholder="请粘贴公众号文章链接，例如：https://mp.weixin.qq.com/s/xxxx" bindinput="onLinkInput" value="{{link}}" auto-height></textarea>
+    <button class="weui-btn weui-btn_primary" bindtap="submitLink" disabled="{{submitting}}">{{submitting ? '提交中...' : '提交'}}</button>
+    <view wx:if="{{result}}" class="result">{{result}}</view>
+  </view>
+</view>

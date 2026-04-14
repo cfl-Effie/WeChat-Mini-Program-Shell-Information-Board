@@ -1,0 +1,13 @@
+<!--pages/login/login.wxml-->
+<view class="container">
+  <view class="logo-area">
+    <image class="logo" src="/images/logo.png" mode="aspectFit"></image>
+    <text class="app-name">贝壳信息栏</text>
+    <text class="slogan">聚合校园资讯，AI帮你读</text>
+  </view>
+  <button class="weui-btn weui-btn_primary" bindtap="handleLogin" wx:if="{{!hasLogin}}">微信一键登录</button>
+  <view class="user-info" wx:else>
+    <image class="avatar" src="{{userInfo.avatarUrl}}"></image>
+    <text class="nickname">{{userInfo.nickName}}</text>
+  </view>
+</view>

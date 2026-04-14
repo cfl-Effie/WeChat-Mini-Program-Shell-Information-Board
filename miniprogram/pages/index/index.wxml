@@ -1,0 +1,17 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="header">
+    <text class="title">贝壳信息栏</text>
+    <view class="subtitle">AI聚合 · 校园资讯</view>
+  </view>
+  <view class="grid">
+    <view class="grid-item" wx:for="{{categories}}" wx:key="id" bindtap="goToList" data-id="{{item.id}}" data-name="{{item.name}}">
+      <image class="icon" src="{{item.icon}}" mode="aspectFit"></image>
+      <text class="name">{{item.name}}</text>
+    </view>
+  </view>
+  <view class="footer">
+    <button class="weui-btn weui-btn_default" bindtap="goToSubmit">提交链接</button>
+    <button wx:if="{{isAdmin}}" class="weui-btn weui-btn_warn" bindtap="goToAdmin">管理审核</button>
+  </view>
+</view>

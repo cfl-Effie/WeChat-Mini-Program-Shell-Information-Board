@@ -1,0 +1,19 @@
+<!--pages/admin/admin.wxml-->
+<view class="container">
+  <view class="tabs">
+    <view class="tab {{currentTab === 'pending' ? 'active' : ''}}" bindtap="switchTab" data-tab="pending">待审核</view>
+    <view class="tab {{currentTab === 'approved' ? 'active' : ''}}" bindtap="switchTab" data-tab="approved">已通过</view>
+  </view>
+  <view class="list">
+    <view class="card" wx:for="{{articles}}" wx:key="id">
+      <view class="title">{{item.aiTitle || '无标题'}}</view>
+      <view class="summary">{{item.aiSummary || '无摘要'}}</view>
+      <view class="time">提交时间：{{item.createdAt}}</view>
+      <view class="actions" wx:if="{{currentTab === 'pending'}}">
+        <button class="approve" bindtap="approve" data-id="{{item._id}}">通过</button>
+        <button class="reject" bindtap="reject" data-id="{{item._id}}">驳回</button>
+      </view>
+    </view>
+    <view wx:if="{{articles.length === 0}}" class="empty">暂无数据</view>
+  </view>
+</view>
